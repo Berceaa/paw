@@ -1,0 +1,325 @@
+@import "tailwindcss";
+
+@theme {
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  --font-inter-mono: "Inter", monospace;
+}
+
+body {
+  background-color: white;
+}
+
+.bg-cercuri {
+  /* background-position: center; */
+  /* background-size: cover; */
+  /* background-repeat: no-repeat; */
+  background-position: 118px 118px;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  direction: ltr;
+  scroll-behavior: smooth;
+  width: 3px;
+  height: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(1, 1, 1, .5);
+  border-radius: 69px;
+}
+
+:root {
+  line-height: 1.5;
+  font-variant-ligatures: none;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.transition-max-width {
+  transition: max-width 0.4s ease, 
+  background-color 0.4s ease,
+  box-shadow 0.4s ease,
+  border-width 0.4s ease,
+  padding 0.4s ease;
+}
+
+/* == ANIMATII */
+
+.anim-moveTag-1 {
+  animation: moveTag-1 6s cubic-bezier(.34,1.56,.64,1)  infinite;
+}
+
+@keyframes moveTag-1 {
+
+  0% {
+    transform: translateY(0%);
+  }
+
+  50% {
+    transform: translateY(-20%);
+  }
+
+  100% {
+    transform: translateY(0%);
+  }
+
+}
+
+.anim-moveTag-2 {
+  animation: moveTag-2 6s cubic-bezier(.34,1.56,.64,1)  infinite;
+}
+
+@keyframes moveTag-2 {
+
+  0% {
+    transform: translateY(0%);
+  }
+
+  50% {
+    transform: translateY(20%);
+  }
+
+  100% {
+    transform: translateY(0%);
+  }
+
+}
+
+/* ==== */
+
+.anim-FadeInFromTop {
+  animation: show-FadeInFromTop .5s ease-in-out;
+}
+
+@keyframes show-FadeInFromTop {
+
+  0% {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+  
+  100% {
+    opacity: 100;
+    transform: translateX(0%);
+  }
+
+}
+
+/* ==== */
+
+.anim-FadeInFromLeft {
+  animation: show-FadeInFromLeft .5s ease-in-out;
+}
+
+@keyframes show-FadeInFromLeft {
+
+  0% {
+    opacity: 0;
+    transform: translateX(-12%);
+  }
+  
+  100% {
+    opacity: 100;
+    transform: translateX(0%);
+  }
+
+}
+
+/* ==== */
+
+.anim-FadeInFromRight {
+  animation: show-FadeInFromRight .5s ease-in-out;
+}
+
+@keyframes show-FadeInFromRight {
+
+  0% {
+    opacity: 0;
+    transform: translateX(15%);
+  }
+  
+  100% {
+    opacity: 100;
+    transform: translateX(0%);
+  }
+
+}
+
+/* ==== */
+
+.anim-FadeInFromBottom {
+  animation: show-FadeInFromBottom .5s ease-in-out;
+}
+
+@keyframes show-FadeInFromBottom {
+
+  0% {
+    opacity: 0;
+    transform: translateY(12%);
+  }
+  
+  100% {
+    opacity: 100;
+    transform: translateY(0%);
+  }
+
+}
+
+/* ==== */
+
+.anim-FadeInFromBottom-2 {
+  animation: show-FadeInFromBottom-2 .5s ease-in-out;
+  /* animation-delay: 1s; */
+}
+
+@keyframes show-FadeInFromBottom-2 {
+
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+  
+  100% {
+    opacity: 100;
+    transform: translateY(0%);
+  }
+
+}
+
+/* ==== */
+
+.anim-FadeInFromBottom-3 {
+  animation: show-FadeInFromBottom-3 .5s ease-in-out;
+  /* animation-delay: 1.5s; */
+}
+
+@keyframes show-FadeInFromBottom-3 {
+
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+  
+  100% {
+    opacity: 100;
+    transform: translateY(0%);
+  }
+
+}
+
+/* ==== */
+
+.anim-FadeIn {
+  animation: show-FadeIn .5s ease-in-out;
+  /* animation-delay: 1.5s; */
+}
+
+@keyframes show-FadeIn {
+
+  0% {
+    opacity: 0;
+  }
+  
+  100% {
+    opacity: 100;
+  }
+
+}
+
+/* ==== */
+
+.anim-moveLaba {
+  animation: moveLaba 6s cubic-bezier(.4,0,.2,1) infinite;
+  /* animation-delay: 3s; */
+}
+
+@keyframes moveLaba {
+
+0% {
+    transform: translate(0%, 0%) rotate(0deg);
+  }
+
+  /* mic dip in jos (anticipatie) */
+  10% {
+    transform: translate(0%, 4%) rotate(0deg);
+  }
+
+  /* apoi dreapta + sus + rotate */
+  25% {
+    transform: translate(6%, -6%) rotate(4deg);
+  }
+
+  /* sta acolo */
+  40% {
+    transform: translate(6%, -6%) rotate(4deg);
+  }
+
+  /* merge in stanga + sus */
+  60% {
+    transform: translate(-6%, -6%) rotate(-4deg);
+  }
+
+  /* sta si aici */
+  75% {
+    transform: translate(-4%, -6%) rotate(-4deg);
+  }
+
+  /* revine la pozitia initiala */
+  100% {
+    transform: translate(0%, 0%) rotate(0deg);
+  }
+
+}
+
+/* ==== */
+
+.anim-moveLaba-2 {
+  animation: moveLaba-2 6s cubic-bezier(.4,0,.2,1) infinite;
+  /* animation-delay: 3s; */
+}
+
+@keyframes moveLaba-2 {
+
+0% {
+    transform: translate(0%, 0%) rotate(0deg);
+  }
+
+  /* mic dip in jos (anticipatie) */
+  10% {
+    transform: translate(0%, 4%) rotate(0deg);
+  }
+
+  /* acum merge in STANGA + sus + rotate invers */
+  25% {
+    transform: translate(-6%, -6%) rotate(-4deg);
+  }
+
+  /* sta acolo */
+  40% {
+    transform: translate(-6%, -6%) rotate(-4deg);
+  }
+
+  /* merge in DREAPTA + sus */
+  60% {
+    transform: translate(6%, -6%) rotate(4deg);
+  }
+
+  /* sta si aici */
+  75% {
+    transform: translate(4%, -6%) rotate(4deg);
+  }
+
+  /* revine la pozitia initiala */
+  100% {
+    transform: translate(0%, 0%) rotate(0deg);
+  }
+
+}
